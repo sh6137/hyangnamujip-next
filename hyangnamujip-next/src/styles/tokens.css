@@ -1,0 +1,134 @@
+/* Landing Reference Design System — generated from tokens.json */
+@font-face { font-family: "Pretendard"; src: url("/fonts/Pretendard-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Pretendard"; src: url("/fonts/Pretendard-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Pretendard"; src: url("/fonts/Pretendard-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Pretendard"; src: url("/fonts/Pretendard-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+:root, [data-theme="light"] {
+  --bg-base: #FFFFFF;
+  --bg-subtle: #F9F9FA;
+  --bg-muted: #F3F4F5;
+  --bg-deep: #121212;
+  --surface-raised: #FFFFFF;
+  --surface-sunken: #F3F4F5;
+  --surface-strong: #E9EAEC;
+  --text-primary: #1F232B;
+  --text-secondary: #595F69;
+  --text-tertiary: #686D76;
+  --text-disabled: #B4B6B9;
+  --text-inverse: #FFFFFF;
+  --border-subtle: #ECEDEF;
+  --border-default: #DCDEE1;
+  --border-strong: #8A8D92;
+  --brand-primary: #1F232B;
+  --brand-primary-hover: #383D47;
+  --brand-primary-pressed: #14171D;
+  --brand-primary-subtle: #EEEFF1;
+  --brand-primary-border: #B9BBC0;
+  --text-on-brand: #FFFFFF;
+  --focus-ring: #1F232B;
+  --danger: #C62A1F;
+  --overlay-scrim: rgba(0,0,0,0.56);
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.04), 0 4px 16px rgba(0,0,0,0.04);
+  --shadow-floating: 0 12px 32px rgba(0,0,0,0.18);
+}
+[data-theme="dark"] {
+  --bg-base: #121212;
+  --bg-subtle: #0A0A0A;
+  --bg-muted: #1A1A1C;
+  --bg-deep: #000000;
+  --surface-raised: #232325;
+  --surface-sunken: #232325;
+  --surface-strong: #3A3B3D;
+  --text-primary: #F3F3F3;
+  --text-secondary: #C4C5C7;
+  --text-tertiary: #939497;
+  --text-disabled: #5E5F62;
+  --text-inverse: #121212;
+  --border-subtle: #2A2A2C;
+  --border-default: #3A3B3D;
+  --border-strong: #7A7B7E;
+  --brand-primary: #F3F3F3;
+  --brand-primary-hover: #DCDCDC;
+  --brand-primary-pressed: #C4C5C7;
+  --brand-primary-subtle: #2A2A2C;
+  --brand-primary-border: #55565A;
+  --text-on-brand: #121212;
+  --focus-ring: #F3F3F3;
+  --danger: #FF7B70;
+  --overlay-scrim: rgba(0,0,0,0.64);
+  --shadow-floating: 0 12px 32px rgba(0,0,0,0.5);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-30: 120px;
+  --space-40: 160px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --radius-2xl: 48px;
+  --radius-full: 9999px;
+  --container-narrow: 1024px;
+  --container: 1200px;
+  --container-wide: 1344px;
+  --container-full: 1440px;
+  --container-text: 680px;
+  --gutter-sm: 20px;
+  --gutter-md: 24px;
+  --gutter-lg: 40px;
+  --section-y-sm: 64px;
+  --section-y-md: 96px;
+  --section-y-lg: 128px;
+  --gap-heading-desc: 24px;
+  --gap-desc-cta: 32px;
+  --gap-header-content: 64px;
+  --gap-grid-sm: 16px;
+  --gap-grid-md: 20px;
+  --gap-grid-lg: 40px;
+  --font-sans: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+}
+.display-xl-lg { font-family: var(--font-sans); font-size: 120px; line-height: 1.0; font-weight: 700; letter-spacing: -0.03em; }
+.display-lg { font-family: var(--font-sans); font-size: 64px; line-height: 1.2; font-weight: 700; letter-spacing: -0.03em; }
+.heading-1-lg { font-family: var(--font-sans); font-size: 52px; line-height: 1.25; font-weight: 700; letter-spacing: -0.03em; }
+.heading-2-lg { font-family: var(--font-sans); font-size: 40px; line-height: 1.3; font-weight: 700; letter-spacing: -0.03em; }
+.heading-3-lg { font-family: var(--font-sans); font-size: 32px; line-height: 1.35; font-weight: 700; letter-spacing: -0.03em; }
+.title-lg { font-family: var(--font-sans); font-size: 24px; line-height: 1.4; font-weight: 700; letter-spacing: -0.03em; }
+.body-lg-lg { font-family: var(--font-sans); font-size: 18px; line-height: 1.55; font-weight: 400; letter-spacing: -0.03em; }
+.body-lg { font-family: var(--font-sans); font-size: 16px; line-height: 1.6; font-weight: 400; letter-spacing: -0.03em; }
+.body-sm-lg { font-family: var(--font-sans); font-size: 14px; line-height: 1.65; font-weight: 400; letter-spacing: -0.03em; }
+.label-lg { font-family: var(--font-sans); font-size: 14px; line-height: 1.4; font-weight: 600; letter-spacing: -0.03em; }
+.caption-lg { font-family: var(--font-sans); font-size: 12px; line-height: 1.4; font-weight: 500; letter-spacing: -0.03em; }
+.display-xl-md { font-family: var(--font-sans); font-size: 64px; line-height: 1.0; font-weight: 700; letter-spacing: -0.03em; }
+.display-md { font-family: var(--font-sans); font-size: 44px; line-height: 1.2; font-weight: 700; letter-spacing: -0.03em; }
+.heading-1-md { font-family: var(--font-sans); font-size: 36px; line-height: 1.25; font-weight: 700; letter-spacing: -0.03em; }
+.heading-2-md { font-family: var(--font-sans); font-size: 30px; line-height: 1.3; font-weight: 700; letter-spacing: -0.03em; }
+.heading-3-md { font-family: var(--font-sans); font-size: 24px; line-height: 1.35; font-weight: 700; letter-spacing: -0.03em; }
+.title-md { font-family: var(--font-sans); font-size: 20px; line-height: 1.4; font-weight: 700; letter-spacing: -0.03em; }
+.body-lg-md { font-family: var(--font-sans); font-size: 17px; line-height: 1.55; font-weight: 400; letter-spacing: -0.03em; }
+.body-md { font-family: var(--font-sans); font-size: 16px; line-height: 1.6; font-weight: 400; letter-spacing: -0.03em; }
+.body-sm-md { font-family: var(--font-sans); font-size: 14px; line-height: 1.65; font-weight: 400; letter-spacing: -0.03em; }
+.label-md { font-family: var(--font-sans); font-size: 14px; line-height: 1.4; font-weight: 600; letter-spacing: -0.03em; }
+.caption-md { font-family: var(--font-sans); font-size: 12px; line-height: 1.4; font-weight: 500; letter-spacing: -0.03em; }
+.display-xl-sm { font-family: var(--font-sans); font-size: 56px; line-height: 1.0; font-weight: 700; letter-spacing: -0.03em; }
+.display-sm { font-family: var(--font-sans); font-size: 34px; line-height: 1.2; font-weight: 700; letter-spacing: -0.03em; }
+.heading-1-sm { font-family: var(--font-sans); font-size: 30px; line-height: 1.25; font-weight: 700; letter-spacing: -0.03em; }
+.heading-2-sm { font-family: var(--font-sans); font-size: 26px; line-height: 1.3; font-weight: 700; letter-spacing: -0.03em; }
+.heading-3-sm { font-family: var(--font-sans); font-size: 22px; line-height: 1.35; font-weight: 700; letter-spacing: -0.03em; }
+.title-sm { font-family: var(--font-sans); font-size: 20px; line-height: 1.4; font-weight: 700; letter-spacing: -0.03em; }
+.body-lg-sm { font-family: var(--font-sans); font-size: 17px; line-height: 1.55; font-weight: 400; letter-spacing: -0.03em; }
+.body-sm { font-family: var(--font-sans); font-size: 15px; line-height: 1.6; font-weight: 400; letter-spacing: -0.03em; }
+.body-sm-sm { font-family: var(--font-sans); font-size: 13px; line-height: 1.65; font-weight: 400; letter-spacing: -0.03em; }
+.label-sm { font-family: var(--font-sans); font-size: 13px; line-height: 1.4; font-weight: 600; letter-spacing: -0.03em; }
+.caption-sm { font-family: var(--font-sans); font-size: 12px; line-height: 1.4; font-weight: 500; letter-spacing: -0.03em; }

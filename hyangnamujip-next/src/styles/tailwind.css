@@ -1,0 +1,45 @@
+/*
+  Tailwind CSS v4 — utilities + theme only.
+  Preflight (Tailwind's reset) is intentionally NOT imported: bundle.css already
+  contains the design system's own reset, and adding Preflight would change the
+  approved layout. Utilities sit in a lower cascade layer than the existing CSS,
+  so new Tailwind classes can be added freely without breaking current styles.
+*/
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+/* Design tokens (tokens.css) exposed as Tailwind theme values. */
+@theme inline {
+  --font-sans: var(--font-sans);
+
+  --color-brand: var(--brand-primary);
+  --color-brand-hover: var(--brand-primary-hover);
+  --color-brand-pressed: var(--brand-primary-pressed);
+  --color-brand-subtle: var(--brand-primary-subtle);
+  --color-bg-base: var(--bg-base);
+  --color-bg-subtle: var(--bg-subtle);
+  --color-bg-muted: var(--bg-muted);
+  --color-bg-deep: var(--bg-deep);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-surface-strong: var(--surface-strong);
+  --color-fg: var(--text-primary);
+  --color-fg-secondary: var(--text-secondary);
+  --color-fg-tertiary: var(--text-tertiary);
+  --color-fg-inverse: var(--text-inverse);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-default: var(--border-default);
+  --color-border-strong: var(--border-strong);
+  --color-danger: var(--danger);
+
+  --radius-xs: var(--radius-xs);
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-2xl: var(--radius-2xl);
+
+  --shadow-sm: var(--shadow-sm);
+  --shadow-floating: var(--shadow-floating);
+}
