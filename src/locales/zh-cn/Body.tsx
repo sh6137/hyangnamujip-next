@@ -80,7 +80,7 @@ export default function Body() {
      </table>
     </div>
    </div>
-   <div className="tpl-sum-split__media"><div className="lp-img lp-img--xl">[이미지 &mdash; 직원이 테이블에서 굽는 모습 / 세로 7:10]</div></div>
+   <div className="tpl-sum-split__media"><div className="lp-img lp-img--xl" dangerouslySetInnerHTML={{ __html: "<video src=\"/assets/grill_v1.mp4\" poster=\"/assets/grill_poster_v1.jpg\" autoplay muted loop playsinline preload=\"metadata\" aria-label=\"店员在桌边用炭火代烤\"></video>" }} /></div>
   </div>
  </div>
 </section>

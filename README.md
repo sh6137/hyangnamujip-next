@@ -116,7 +116,11 @@ pyftsubset LINESeedTW_OTF_Rg.otf --text-file=chars.txt --flavor=woff2 --layout-f
 `public/assets/map_*.svg`는 글자를 텍스트로 쓰고, 필요한 글꼴을 SVG 안에 내장해 두었어요. 약도 문구를 바꾸려면 디자이너에게 새 SVG를 받아 같은 방식으로 글꼴을 내장하거나, 글자를 아웃라인(path)으로 바꿔서 받아 주세요.
 
 ### 4. 히어로 영상
-React는 서버 렌더링 때 `<video muted>`의 `muted` 속성을 HTML에 출력하지 않아요. 그러면 iOS에서 자동재생이 막혀요. 그래서 히어로 영상만 `dangerouslySetInnerHTML`로 넣었어요(`Body.tsx` 상단 `HERO_VIDEO`). 일부러 이렇게 한 것이니 JSX로 바꾸지 말아 주세요.
+React는 서버 렌더링 때 `<video muted>`의 `muted` 속성을 HTML에 출력하지 않아요. 그러면 iOS에서 자동재생이 막혀요. 그래서 히어로 영상과 '처음이세요?' 섹션의 굽는 장면 영상은 `dangerouslySetInnerHTML`로 넣었어요(히어로는 `Body.tsx` 상단 `HERO_VIDEO`). 일부러 이렇게 한 것이니 JSX로 바꾸지 말아 주세요.
+
+- `Effects.tsx` 끝의 짧은 스크립트가 영상을 다시 음소거하고 재생을 시도해요. 자동재생이 막혀도 첫 터치·스크롤 때 다시 재생해요. 아이폰 '저전력 모드'에서는 어떤 사이트도 자동재생이 안 돼요. 이때는 재생 버튼 대신 첫 장면 사진만 보여요.
+- PC에서 히어로 영상은 최대 1512px(맥북 14인치 기준)까지만 넓어지고, 더 넓은 화면에서는 양옆을 어두운 색 `#221F1E`로 채워요(영상과 경계는 직선, 흐림 효과 없음).
+- 굽는 장면 영상: `grill_v1.mp4` (1050×1500, 세로 7:10). PC 최대 403×576px로 보여요.
 
 | 파일 | 쓰는 화면 | 크기 | 용량 |
 |---|---|---|---|
@@ -143,13 +147,14 @@ React는 서버 렌더링 때 `<video muted>`의 `muted` 속성을 HTML에 출�
 ## 검색 결과 문구 (title · description)
 
 - 5개 언어의 `title`, `description`, `openGraph`, `twitter` 문구는 각 `page.tsx`의 `metadata`에 직접 적혀 있어요. 기준 문서는 `향나무집_검색결과_title_description.md`(2026-12-07 확정)예요.
+- `title`(검색 결과)은 키워드가 먼저, `openGraph.title`·`twitter.title`(공유 미리보기)은 가게 이름이 먼저예요. 일부러 다르게 둔 거예요(2026-12-10 결정). `openGraph.siteName`은 언어별 가게 이름이에요.
 - 이 문구는 디자인 원본 HTML에서 가져오면 안 돼요. 원본 HTML의 `<title>`은 작업용 이름("향나무집 랜딩페이지 (한국어판)" 등)으로 바뀌어 있을 수 있어요.
 - `og:image`(공유 미리보기 사진)는 아직 정하지 않았어요. 정해지면 `openGraph.images`에 넣어 주세요.
 - `og:url`과 canonical은 `src/lib/site.ts`의 `SITE_URL`(기본값 `https://hyangnamujip.com`)로 만들어져요.
 
 ## SEO · GEO · GA4 세팅 (2026-12-07)
 
-자세한 내용과 배포 전후 할 일은 `개발자_전달사항.md`에 있어요. 코드 위치만 정리해요.
+자세한 내용과 배포 전후 할 일은 `개발자_전달사항.md`와 `향나무집_플랫폼할일_개발연동.md`(2장이 개발자 연동 목록)에 있어요. 코드 위치만 정리해요.
 
 | 항목 | 위치 |
 |---|---|

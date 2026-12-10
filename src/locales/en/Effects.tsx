@@ -91,6 +91,19 @@ export default function Effects() {
         upd(); window.addEventListener('scroll', upd, { passive:true });
       }
     })();
+
+
+    (function(){
+      // Autoplay safety net: some browsers (iOS Low Power Mode, data saver, or a missing muted attribute)
+      // block autoplay and show a play button. Force muted, try again, and retry on the first user touch or scroll.
+      var vids=[].slice.call(document.querySelectorAll("video[autoplay]"));
+      function kick(){vids.forEach(function(v){v.muted=true;v.defaultMuted=true;v.setAttribute("muted","");v.playsInline=true;
+        if(v.paused){var r=v.play();if(r&&r.catch)r.catch(function(){});}});}
+      kick();
+      document.addEventListener("visibilitychange",function(){if(!document.hidden)kick();});
+      ["touchstart","pointerdown","scroll","keydown"].forEach(function(e){window.addEventListener(e,kick,{passive:true});});
+      if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;vids.forEach(function(v){if(v===x.target&&v.paused){var r=v.play();if(r&&r.catch)r.catch(function(){});}});});});vids.forEach(function(v){io.observe(v);});}
+    })();
   }, []);
   return null;
 }

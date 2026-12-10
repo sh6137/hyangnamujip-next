@@ -1,4 +1,10 @@
 /* Page-specific styles from the original inline <style> (zh-cn). */
+@font-face{font-family:"LINE Seed KR";src:url("/fonts/lineseedkr/LINESeedKR-Rg-ko.woff2") format("woff2");font-weight:100 500;font-style:normal;font-display:swap}
+@font-face{font-family:"LINE Seed KR";src:url("/fonts/lineseedkr/LINESeedKR-Bd-ko.woff2") format("woff2");font-weight:600 900;font-style:normal;font-display:swap}
+
+@font-face{font-family:"LINE Seed KR Hangul";src:url("/fonts/lineseedkr/LINESeedKR-Rg-hangul.woff2") format("woff2");font-weight:100 500;font-style:normal;font-display:swap;unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3}
+@font-face{font-family:"LINE Seed KR Hangul";src:url("/fonts/lineseedkr/LINESeedKR-Bd-hangul.woff2") format("woff2");font-weight:600 900;font-style:normal;font-display:swap;unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3}
+
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 
 @font-face{font-family:"MiSans";src:url("/fonts/misans/MiSans-Regular-sub.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
@@ -7,7 +13,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @font-face{font-family:"MiSans";src:url("/fonts/misans/MiSans-Bold-sub.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 
 :root{
-  --font-sans:"MiSans",Pretendard,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+  --font-sans:"LINE Seed KR Hangul","MiSans",Pretendard,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
   --brand-primary:#D01103;
   --brand-primary-hover:#B30F03;
   --brand-primary-pressed:#960C02;
@@ -31,7 +37,7 @@ body,body *{letter-spacing:0!important}
 body{word-break:normal;line-break:strict}
 .hn-nowrap{white-space:nowrap}
 @media(max-width:1199px){.tpl-list-defs__col{grid-template-columns:minmax(0,1fr)!important;gap:var(--space-1)}}
-[lang="ko"]{font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+[lang="ko"]{font-family:"LINE Seed KR",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
 /* Header nav and footer use the same stack as the body here */
 .hn-mapbtn{background:#F8F8F8;color:#3D3A35;gap:10px;padding:0 var(--space-5) 0 var(--space-4)}
 .hn-mapbtn:hover{background:#F0F0F0}
@@ -270,3 +276,8 @@ main a.hn-spot:focus-visible{outline:2px solid var(--brand-primary);outline-offs
 .hn-spot__map{display:inline-flex;align-items:center;gap:4px;margin-top:2px;font:600 13px/1.4 var(--font-sans);color:var(--text-tertiary,#888)}
 .hn-spot__map svg{width:12px;height:12px}
 @media(hover:hover){main a.hn-spot:hover .hn-spot__map{color:var(--text-primary,#111)}}
+main #guide .tpl-sum-split__media .lp-img{aspect-ratio:7 / 10;position:relative;overflow:hidden;background:#1a1410}
+main #guide .tpl-sum-split__media .lp-img > video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+@media(min-width:1513px){.hn-hero{background:#221F1E}.hn-hero .tpl-hero-visual__media{left:calc(50% - 756px);right:auto;width:1512px}}
+@media(min-width:1200px){main #guide .tpl-sum-split__grid{grid-template-columns:minmax(0,1fr) min(33.6%,403px)}main #guide .tpl-sum-split__media{margin-top:88px}}
+video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}video::-webkit-media-controls{display:none!important}

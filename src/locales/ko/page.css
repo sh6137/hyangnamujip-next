@@ -149,3 +149,5 @@ main .hn-menu-extra .lp-list > .lp-row:last-child{border-bottom:0}
 @font-face{font-family:"LINE Seed KR";src:url("/fonts/lineseedkr/LINESeedKR-Bd-hero.woff2") format("woff2");font-weight:600 800;font-style:normal;font-display:swap}
 .hn-hero h1,.hn-hero .tpl-hero-visual__sub{font-family:"LINE Seed KR",var(--font-sans)}
 .hn-faq{margin-top:var(--gap-header-content)}
+@media(min-width:1513px){.hn-hero{background:#221F1E}.hn-hero .tpl-hero-visual__media{left:calc(50% - 756px);right:auto;width:1512px}}
+video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}video::-webkit-media-controls{display:none!important}

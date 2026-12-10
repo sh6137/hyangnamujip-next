@@ -58,7 +58,7 @@ export default function Body() {
      <div className="lp-acc__item"><button className="lp-acc__head" aria-expanded="false">What should I order first?</button><div className="lp-acc__panel c-secondary">Order Premium Beef Tripe (teukyang). It is the leanest, mildest cut, and the one most people like right away.</div></div>
     </div>
    </div>
-   <div className="tpl-sum-split__media"><div className="lp-img lp-img--xl">[IMAGE &mdash; Staff grilling at the table / tall 7:10]</div></div>
+   <div className="tpl-sum-split__media"><div className="lp-img lp-img--xl" dangerouslySetInnerHTML={{ __html: "<video src=\"/assets/grill_v1.mp4\" poster=\"/assets/grill_poster_v1.jpg\" autoplay muted loop playsinline preload=\"metadata\" aria-label=\"Staff grilling beef tripe over charcoal at the table\"></video>" }} /></div>
   </div>
  </div>
 </section>
